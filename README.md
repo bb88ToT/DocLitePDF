@@ -3,7 +3,7 @@
 > **100% 本地离线、零会员、不上传云端** 的 Windows 桌面 PDF 合并 / 拆分 / 智能压缩工具。  
 > 专为高校网申、学习通/教务材料提交与敏感文档日常处理打造。
 
-**快速入口**：[前往 Releases 下载绿色免安装包](https://github.com/bb88ToT/QyePDF/releases/latest) · [查看本地运行说明](docs/运行说明.txt) · [合规自检表](docs/合规自检表.md)
+**快速入口**：[前往 Releases 下载绿色免安装包](https://github.com/bb88ToT/QyePDF/releases/latest) · [查看本地运行说明](docs/运行说明.txt)
 
 ![轻页 PDF 主界面](assets/screenshot_main.png)
 
